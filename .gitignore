@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editors
+.vscode/
+.idea/
+*.sublime-*
+*.DS_Store # macOS specific
+
+# Environments
+.env
+venv/
+env/
+# virtualenv environments
+.venv
+.virtualenv
+.python-version # pyenv specific
+# SQLite database files
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+*.log.*
+
+# OS generated files
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Misc
+*.bak
+*.swp
